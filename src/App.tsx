@@ -8,7 +8,7 @@ import { About } from "./components/About"
 import { Location } from "./components/Location"
 import { Contact } from "./components/Contact"
 import { BusinessHours } from "./components/BusinessHours"
-import { Reviews } from "./components/Reviews"
+// import { Reviews } from "./components/Reviews"
 import WhatsAppButton from "./components/WhatsAppButton"
 import { Footer } from "./components/Footer"
 
