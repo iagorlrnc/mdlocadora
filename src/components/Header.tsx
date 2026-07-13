@@ -1,7 +1,12 @@
 import { Menu, X } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 
-export function Header() {
+interface HeaderProps {
+  currentPage: "home" | "privacy"
+  onNavigateToHome: (targetSection?: string) => void
+}
+
+export function Header({ currentPage, onNavigateToHome }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const headerRef = useRef<HTMLElement | null>(null);
 
@@ -21,6 +26,12 @@ export function Header() {
   }, [isMenuOpen]);
 
   const scrollToSection = (sectionId: string) => {
+    if (currentPage === "privacy") {
+      setIsMenuOpen(false);
+      onNavigateToHome(sectionId);
+      return;
+    }
+
     const element = document.getElementById(sectionId);
     if (element) {
       // calcula posição do topo da section considerando a altura do header sticky
@@ -45,7 +56,10 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center">
-            <div className="flex items-center text-2xl font-bold gap-2">
+            <button
+              onClick={() => onNavigateToHome()}
+              className="flex items-center text-2xl font-bold gap-2 cursor-pointer focus:outline-none"
+            >
               <img
                 src="images/icon_MD_quality.png"
                 alt="MD"
@@ -54,7 +68,7 @@ export function Header() {
               <span className="align-middle lg:hidden xl:inline-block">
                 <span className="text-[#d87934]">MD</span>Locadora
               </span>
-            </div>
+            </button>
           </div>
 
           <nav className="hidden lg:flex space-x-6 items-center flex-nowrap">

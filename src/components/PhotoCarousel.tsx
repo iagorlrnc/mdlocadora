@@ -204,10 +204,11 @@ export const PhotoCarousel = () => {
                 >
                   <img
                     src={photo}
-                    alt={`Foto ${index + 1}`}
+                    alt={`Galeria de fotos MD Locadora - Pátio e Equipamentos ${index + 1}`}
                     className={`rounded-lg shadow-lg w-full ${getImageHeight(index)} object-cover transition-transform duration-300 hover:scale-105 select-none cursor-pointer`}
                     draggable={false}
                     onClick={() => handleImageClick(photo)}
+                    loading="lazy"
                   />
                 </div>
               ))}
@@ -220,10 +221,11 @@ export const PhotoCarousel = () => {
                 >
                   <img
                     src={photo}
-                    alt={`Foto ${index + 1}`}
+                    alt={`Galeria de fotos MD Locadora - Pátio e Equipamentos ${index + 1}`}
                     className={`rounded-lg shadow-lg w-full ${getImageHeight(index)} object-cover transition-transform duration-300 hover:scale-105 select-none cursor-pointer`}
                     draggable={false}
                     onClick={() => handleImageClick(photo)}
+                    loading="lazy"
                   />
                 </div>
               ))}

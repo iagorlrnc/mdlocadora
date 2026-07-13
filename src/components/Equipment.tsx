@@ -325,8 +325,9 @@ export function Equipment() {
               <div className="relative overflow-hidden bg-gray-200 h-40 sm:h-48 md:h-56 lg:h-60">
                 <img
                   src={item.image_url}
-                  alt={item.name}
+                  alt={`${item.name} para aluguel em Palmas - MD Locadora`}
                   className="w-full h-full object-cover"
+                  loading="lazy"
                 />
                 {!isFilterOpen && (
                   <ClickHandAnimation
@@ -398,8 +399,9 @@ export function Equipment() {
               <div className="h-44 overflow-hidden bg-gray-200">
                 <img
                   src={selectedItem.image_url}
-                  alt={selectedItem.name}
+                  alt={`${selectedItem.name} em detalhe - MD Locadora`}
                   className="w-full h-full object-cover"
+                  loading="lazy"
                 />
               </div>
               <div className="p-4">

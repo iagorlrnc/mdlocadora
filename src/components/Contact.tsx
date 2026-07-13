@@ -55,6 +55,16 @@ export function Contact() {
       const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID as string
       const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY as string
 
+      if (!serviceId || !templateId || !publicKey) {
+        console.error("Erro: Configurações do EmailJS (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID ou VITE_EMAILJS_PUBLIC_KEY) não foram definidas no ambiente.")
+        setSubmitStatus("error")
+        setTimeout(() => {
+          setSubmitStatus("idle")
+        }, 3000)
+        setIsSubmitting(false)
+        return
+      }
+
       const templateParams = {
         name: formData.name,
         phone: formData.phone,

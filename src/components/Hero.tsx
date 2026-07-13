@@ -32,8 +32,9 @@ export function Hero() {
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
               <img
                 src="images/md_hero.jpg"
-                alt="Equipamentos de construção"
+                alt="Equipamentos de construção civil para locação - MD Locadora"
                 className="rounded-lg shadow-2xl w-full h-auto"
+                fetchPriority="high"
               />
             </div>
           </div>

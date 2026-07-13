@@ -79,13 +79,15 @@ export function About() {
             <div className="grid grid-cols-2 gap-4">
               <img
                 src="images/md_about2.jpg"
-                alt="Equipamentos MD Locadora"
+                alt="Equipamentos de construção civil da MD Locadora em Palmas TO"
                 className="rounded-lg shadow-xl w-full h-64 object-cover"
+                loading="lazy"
               />
               <img
                 src="images/md_about1.jpg"
-                alt="Construção"
+                alt="Obra em andamento com andaimes e escoras da MD Locadora"
                 className="rounded-lg shadow-xl w-full h-64 object-cover mt-8"
+                loading="lazy"
               />
             </div>
             <div className="absolute -bottom-6 -left-6 bg-[#d87934] text-white p-6 rounded-lg shadow-2xl">

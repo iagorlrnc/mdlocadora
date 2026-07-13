@@ -68,7 +68,7 @@ export function ClickHandAnimation({
       transition: {
         duration: 0.6,
         times: [0, 0.5, 1],
-        ease: "easeInOut",
+        ease: "easeInOut" as const,
       },
     },
   };
@@ -83,7 +83,7 @@ export function ClickHandAnimation({
         duration: 3,
         times: [0, 0.2, 0.3, 0.8, 1],
         repeat: Infinity,
-        ease: "easeInOut",
+        ease: "easeInOut" as const,
       },
     },
   };

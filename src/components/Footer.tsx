@@ -1,12 +1,19 @@
 import { Phone, Mail, MapPin, Instagram } from 'lucide-react';
 
-export function Footer() {
+interface FooterProps {
+  onNavigateToPrivacy: () => void
+  onOpenCookiePreferences: () => void
+  onNavigateToSection: (sectionId: string) => void
+}
+
+export function Footer({
+  onNavigateToPrivacy,
+  onOpenCookiePreferences,
+  onNavigateToSection,
+}: FooterProps) {
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+    onNavigateToSection(sectionId)
+  }
 
   return (
     <footer className="bg-[#2b2220] text-white pt-12 pb-6">
@@ -137,8 +144,22 @@ export function Footer() {
         </div>
 
         <div className="border-t border-gray-700 pt-6 mt-6">
-          <div className="text-center text-sm text-gray-400">
+          <div className="flex flex-col md:flex-row justify-center items-center gap-2 md:gap-4 text-sm text-gray-400">
             <p>&copy; 2026 MD Locadora. Todos os direitos reservados.</p>
+            <span className="hidden md:inline text-gray-600">|</span>
+            <button
+              onClick={onNavigateToPrivacy}
+              className="hover:text-white transition-colors cursor-pointer text-gray-400"
+            >
+              Política de Privacidade
+            </button>
+            <span className="hidden md:inline text-gray-600">|</span>
+            <button
+              onClick={onOpenCookiePreferences}
+              className="hover:text-white transition-colors cursor-pointer text-gray-400"
+            >
+              Preferências de Cookies
+            </button>
           </div>
         </div>
       </div>
