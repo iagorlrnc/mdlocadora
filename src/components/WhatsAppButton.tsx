@@ -1,4 +1,4 @@
-import { MessageCircle } from 'lucide-react';
+import WhatsAppIcon from './WhatsAppIcon';
 
 export default function WhatsAppButton() {
   const whatsappNumber = '556332171080';
@@ -14,7 +14,7 @@ export default function WhatsAppButton() {
       style={{ backgroundColor: '#25D366' }}
       aria-label="Fale conosco pelo WhatsApp"
     >
-      <MessageCircle size={32} className="text-white" />
+      <WhatsAppIcon size={32} className="text-white" />
     </a>
   );
 }

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react"
-import { Phone, Mail, MessageCircle, Send, ChevronDown } from "lucide-react"
+import { Phone, Mail, Send, ChevronDown } from "lucide-react"
+import WhatsAppIcon from "./WhatsAppIcon"
 import emailjs from "@emailjs/browser"
 
 export function Contact() {
@@ -396,7 +397,7 @@ export function Contact() {
 
               <div className="flex items-start gap-4 bg-white p-5 rounded-lg shadow-md hover:shadow-lg transition-shadow">
                 <div className="bg-[#25D366] p-3 rounded-full">
-                  <MessageCircle className="text-white" size={24} />
+                  <WhatsAppIcon className="text-white" size={24} />
                 </div>
                 <div>
                   <h4 className="font-bold text-[#2b2220] mb-1">WhatsApp</h4>
@@ -418,7 +419,7 @@ export function Contact() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1da851] text-white px-8 py-4 rounded-lg font-semibold transition-all transform hover:scale-105 shadow-lg w-full justify-center"
             >
-              <MessageCircle size={24} />
+              <WhatsAppIcon size={24} />
               Falar no WhatsApp
             </a>
           </div>
